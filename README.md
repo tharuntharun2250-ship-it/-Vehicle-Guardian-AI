@@ -67,7 +67,7 @@ Do not publish private academic files, databases, or images without authorizatio
 
 ## Attribution
 
-Based on the VIT 2025 Vehicle Overload Detection group capstone by Tharun P and Vetrivel B. Original model trained before this portfolio modernization.
+Based on the VIT 2025 Vehicle Overload Detection group capstone by Tharun P . Original model trained before this portfolio modernization.
 
 ## Updating an existing installation
 Stop the server, extract this archive over your existing Vehicle-Guardian-AI folder, and keep your existing .venv/ and data/ directories. Run start-existing.bat to start without reinstalling dependencies. Previous records and their optional metadata remain in SQLite; the simplified UI no longer collects it. Legacy CSV/API metadata remains compatible with historical records.
