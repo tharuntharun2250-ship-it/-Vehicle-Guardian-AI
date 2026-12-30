@@ -1,4 +1,8 @@
 # Vehicle Guardian AI — Vehicle Overload Detection (Local Model)
+## 🌐 Live Demo
+
+- [Launch Vehicle Guardian AI](https://vehicle-guardian-ai.onrender.com)
+- [GitHub Repository](https://github.com/tharuntharun2250-ship-it/-Vehicle-Guardian-AI)
 
 Vehicle Guardian AI is a modernized portfolio application based on the original 2025 VIT B.Sc. Computer Science group capstone. It analyzes vehicle images using the **original downloaded YOLO11 Nano trained checkpoint**. Inference is performed directly on the machine, without a Roboflow inference API key.
 
