@@ -1,0 +1,1378 @@
+[
+  {
+    "file": "01-NT.jpg",
+    "sha256": "0b8a8467311ec129cdc23df32ca065d79ad1e9e4c36a244520da472a75b3b41b",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/01-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/01-NT.jpg"
+    ]
+  },
+  {
+    "file": "02-NT.jpg",
+    "sha256": "7f4e2b3ffe6ab09a658a1fdcbdf521aee4bf9f85cf281012fad5c70d12d697b7",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/02-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/02-NT.jpg"
+    ]
+  },
+  {
+    "file": "03-NT.jpg",
+    "sha256": "73fc514b1b94da586d17f95fa75265d82772fcc011657e0475ef4828c747ad44",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/03-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/03-NT.jpg"
+    ]
+  },
+  {
+    "file": "04-NT.jpg",
+    "sha256": "8d5aefabe39ed16cc143370666fb0a86db25cc3487d5f2558319d7acba6bb546",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/04-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/04-NT.jpg"
+    ]
+  },
+  {
+    "file": "05-NT.jpg",
+    "sha256": "1af5623af0add23aaabebc5a0e8b54583937cbfa6f76a336fe36b43e22d04313",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/05-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/05-NT.jpg"
+    ]
+  },
+  {
+    "file": "06-NT.jpg",
+    "sha256": "cb8816103365322a261929a24bcd3a598efcf018455d0132c9e4248d714ec269",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/06-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/06-NT.jpg"
+    ]
+  },
+  {
+    "file": "07-NT.jpg",
+    "sha256": "97016c56c2c8b123e6e9c4b11c9d05a497fd8629fbd610e5dade7d335d4c2084",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/07-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/07-NT.jpg"
+    ]
+  },
+  {
+    "file": "08-NT.jpg",
+    "sha256": "03207ad38b0fc161dbfc3a3e73bf4800f471fa8afe235860a899b10c15b3f030",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/08-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/08-NT.jpg"
+    ]
+  },
+  {
+    "file": "09-NT.jpg",
+    "sha256": "444bfe927aa46529206c04c9f349414bf9ddca45ff59464708b91d2f940d2e1b",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/09-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/09-NT.jpg"
+    ]
+  },
+  {
+    "file": "10-NT.jpg",
+    "sha256": "4e664b183768d9915ca1e91d3c4fd0cefad25443439c3f522c90acc46f65726b",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/10-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/10-NT.jpg"
+    ]
+  },
+  {
+    "file": "11-NT.jpg",
+    "sha256": "cb1415a7d8d87ea2fceefdba0ba8278ee689eda37c6ad09614ea8ce9fda122ef",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/11-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/11-NT.jpg"
+    ]
+  },
+  {
+    "file": "12-NT.jpg",
+    "sha256": "2d8745b81481e0bee164a668ab1d16389832a6dacbc96fd1b29093dfd7399455",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/12-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/12-NT.jpg"
+    ]
+  },
+  {
+    "file": "13-NT.jpg",
+    "sha256": "d75f5fe8df6b3d2a90a23ff6b10535a0bea0d2647f15623b12e03aa7ad6ec528",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/13-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/13-NT.jpg"
+    ]
+  },
+  {
+    "file": "14-NT.jpg",
+    "sha256": "7a0e04f802a3c3a5e4ab4f77b06a4f1d83c64217f28524c73e9d3768136b4ad4",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/14-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/14-NT.jpg"
+    ]
+  },
+  {
+    "file": "15-NT.jpg",
+    "sha256": "34f55389720e3929277f3a0bb6033059f99ac14ee5c5f49da236de5568cc84cc",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/15-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/15-NT.jpg"
+    ]
+  },
+  {
+    "file": "16-NT.jpg",
+    "sha256": "518a39cfe7d68a77e09558762775ed1d924b44c65ddf5772c631c5be00b69bf4",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/16-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/16-NT.jpg"
+    ]
+  },
+  {
+    "file": "17-NT.jpg",
+    "sha256": "0c8a88c8aedbf182b2435ed3d1572c4fb8b26a4a2f7f0b8825f8d035b2c20aef",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/17-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/17-NT.jpg"
+    ]
+  },
+  {
+    "file": "18-NT.jpg",
+    "sha256": "a37c06d254730cd82dd5072b552348a62c1b5756bbc3555f2340b5e7e39638df",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/18-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/18-NT.jpg"
+    ]
+  },
+  {
+    "file": "19-NT.jpg",
+    "sha256": "b7f75f6d0e6c30927c6dee585b00617bf1c28ac97246a61fa97d9834af59a494",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/19-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/19-NT.jpg"
+    ]
+  },
+  {
+    "file": "20-NT.jpg",
+    "sha256": "e4d728a854fff67d0feb3a5656cb34846037299a47091f9bf84f0b00f9aa7229",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/20-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/20-NT.jpg"
+    ]
+  },
+  {
+    "file": "21-NT.jpg",
+    "sha256": "c06950db98026bb11c171d44de5c20903fe99f7e7155f6fe4239d8a7e06efb35",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/21-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/21-NT.jpg"
+    ]
+  },
+  {
+    "file": "22-NT.jpg",
+    "sha256": "7dd78c92bb681de3480ab9abca78ac68c78c77d11c145651fb36beca13abf203",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/22-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/22-NT.jpg"
+    ]
+  },
+  {
+    "file": "23-NT.jpg",
+    "sha256": "fedcc88c7835647bc1056d13dc658b13991b8580ab7c7bcc8f1c6f9be086fbf3",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/23-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/23-NT.jpg"
+    ]
+  },
+  {
+    "file": "24-NT.jpg",
+    "sha256": "3dd854da82f8371a4d0fa977bf34088e046de6f713a236f81d59cd55840caf8b",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/24-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/24-NT.jpg"
+    ]
+  },
+  {
+    "file": "25-NT.jpg",
+    "sha256": "26278975a487bd6dae9205a1c074e9111be0817e043fb21be5ef62c19c547db5",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/25-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/25-NT.jpg"
+    ]
+  },
+  {
+    "file": "26-NT.jpg",
+    "sha256": "da1c3c241ee687cb775a9e2daab9d86210a1bec8dabd8517d4d5707b07fd0b86",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/26-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/26-NT.jpg"
+    ]
+  },
+  {
+    "file": "27-NT.jpg",
+    "sha256": "61bdfed2a6af17680253fbca12774b34003c844278ada2c52b347abbce04e706",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/27-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/27-NT.jpg"
+    ]
+  },
+  {
+    "file": "28-NT.jpg",
+    "sha256": "643d0e7b53b62ed9580fe9fa9f48655d68cd4dda745c48417f3fd56a4644bb19",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/28-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/28-NT.jpg"
+    ]
+  },
+  {
+    "file": "29-NT.jpg",
+    "sha256": "34953dc7d4c905b1e4e7f2ed103b1a6868e8da5b53a0b23b8ae23ad366327384",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/29-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/29-NT.jpg"
+    ]
+  },
+  {
+    "file": "30-NT.jpg",
+    "sha256": "00f8c816a3dc8ada09bf6937b03afacfabf543b6ee36a7deba2d1ad28151e1d5",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/30-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/30-NT.jpg"
+    ]
+  },
+  {
+    "file": "31-NT.jfif",
+    "sha256": "1fcf9848cfde943b19b077ba3d0d20485e98480306b3085476420f9935b4ce24",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/31-NT.jfif",
+      "Guide upload/OT  NT/OT & NT/31-NT.jfif"
+    ]
+  },
+  {
+    "file": "32-NT.jpg",
+    "sha256": "81c7759fb8e9aed3c60936ca1fedd54786b28037125b8cc09111bbbdf9d63f6c",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/32-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/32-NT.jpg"
+    ]
+  },
+  {
+    "file": "33-NT.jpg",
+    "sha256": "8bed8adaf2bbd46286701bb3c804a70673c5d1161f436cc2f4aec3873d300a7f",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/33-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/33-NT.jpg"
+    ]
+  },
+  {
+    "file": "34-NT.jpg",
+    "sha256": "72cfdc10128eff291b44e96d273b2b50cdbb20c3995987d315cee5c0e34b0787",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/34-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/34-NT.jpg"
+    ]
+  },
+  {
+    "file": "35-NT.jpg",
+    "sha256": "397f482510e26d62ffbd53cc3f0d4f0bc43438ca11687478098622c0c91121c3",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/35-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/35-NT.jpg"
+    ]
+  },
+  {
+    "file": "36-NT.jpg",
+    "sha256": "0db5b5d7ec192419828e116b464e5907f2af27dbb2b0da1dd13a1cd9dc2b7659",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/36-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/36-NT.jpg"
+    ]
+  },
+  {
+    "file": "37-NT.jpg",
+    "sha256": "9a7d11388029419c922bff15069f31e030a84c075a9dcfce4ebf20922f079612",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/37-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/37-NT.jpg"
+    ]
+  },
+  {
+    "file": "38-NT.jpg",
+    "sha256": "d6df4ec0ed02c15fc68c635d86badeb7f8d1b198d040a8b97f1963503b133846",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/38-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/38-NT.jpg"
+    ]
+  },
+  {
+    "file": "39-NT.jpg",
+    "sha256": "1886f3bc46b5eb9447b5ccf7ba962fdffeb0f9b7c992ef9222a8eec30a898445",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/39-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/39-NT.jpg"
+    ]
+  },
+  {
+    "file": "40-NT.jpg",
+    "sha256": "2538b2f66435f003f5c52e0ce403c8eeeb751b43703e5a204877c23bf9a63044",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/40-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/40-NT.jpg"
+    ]
+  },
+  {
+    "file": "41-NT.jpg",
+    "sha256": "02aedaa01506c4f7f9b72101ae0c15d7d20f4740cf1969cd30a93d3fd63db586",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/41-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/41-NT.jpg"
+    ]
+  },
+  {
+    "file": "42-NT.jpg",
+    "sha256": "d5ef521892032b35c2104e927282c27c9a55b5d5d8e40badafb040391c39b87e",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/42-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/42-NT.jpg"
+    ]
+  },
+  {
+    "file": "43-NT.jpg",
+    "sha256": "baf4b7775ad811d8bb39c8c78b22f2fc3aa94dcce8d10f6ab7bb7ca5599ded7f",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/43-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/43-NT.jpg"
+    ]
+  },
+  {
+    "file": "44-NT.jpg",
+    "sha256": "b7727876b4d3d07220c1ab836283f399d595d0392def50abf53da45d5467703c",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/44-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/44-NT.jpg"
+    ]
+  },
+  {
+    "file": "45-NT.jpg",
+    "sha256": "bb4abb47c78005422072b69e43c59f0c1791515fbd8d462f19539fdc717efe7d",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/45-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/45-NT.jpg"
+    ]
+  },
+  {
+    "file": "46-NT.jpg",
+    "sha256": "5d3e3b953875183def58c7ad84afd2c2b473852ebb19594b83fc03ec7d93a523",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/46-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/46-NT.jpg"
+    ]
+  },
+  {
+    "file": "47-NT.jpg",
+    "sha256": "17227f6f84c1618eb815968103c6b79c4855d60c1dd472d587d94dd53b224a23",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/47-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/47-NT.jpg"
+    ]
+  },
+  {
+    "file": "48-NT.jpg",
+    "sha256": "af09ec5bf9af8fb2de6c66fed2d66acbf2c87c331ec9f62778cbd5242395bf12",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/48-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/48-NT.jpg"
+    ]
+  },
+  {
+    "file": "49-NT.jpg",
+    "sha256": "fd7761a03d50e3aecfdc462feb623eb5de94f42845a50a11a77681789b84bc2f",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/49-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/49-NT.jpg"
+    ]
+  },
+  {
+    "file": "50-NT.jpg",
+    "sha256": "6826ae3a43fbeea4c1eadf95608573b643d4fcbf8b5c2e694a9f6ed1a770b03a",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/50-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/50-NT.jpg"
+    ]
+  },
+  {
+    "file": "51-NT.jpg",
+    "sha256": "9dd03265b0336c29d660bf0df6138b8bc53043a1e47c37c39957e4d46b6bffd8",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/51-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/51-NT.jpg"
+    ]
+  },
+  {
+    "file": "52-NT.jpg",
+    "sha256": "8df05603129b43b2078575b02cc9c20caedf9397bd2a21200e8594d8aa378593",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/52-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/52-NT.jpg"
+    ]
+  },
+  {
+    "file": "53-NT.jpg",
+    "sha256": "6b3deb252e9d2731ff5e90e4d4bc4c76489339b73c3ff9e16fcad015b12355c5",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/53-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/53-NT.jpg"
+    ]
+  },
+  {
+    "file": "54-NT.jpg",
+    "sha256": "3af2e30ac085911665142f4b9d6051acd1685a7822f8625cd9f512bc35e9546a",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/54-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/54-NT.jpg"
+    ]
+  },
+  {
+    "file": "55-NT.jpg",
+    "sha256": "d22e4f4fbcdd7e50fbf7967b95421dd0d7a7bf305b17031f27844bdd4b67d720",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/55-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/55-NT.jpg"
+    ]
+  },
+  {
+    "file": "56-NT.jpg",
+    "sha256": "cc8e9cb9d25cdf6d7aa27d0e9b8538ac6828dc2365ee981396619711e73b517a",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/56-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/56-NT.jpg"
+    ]
+  },
+  {
+    "file": "57-NT.jpg",
+    "sha256": "409accf5e9adc34dcfd08c3b589f81e0a44b89229b320a35357db695482b5287",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/57-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/57-NT.jpg"
+    ]
+  },
+  {
+    "file": "58-NT.jpg",
+    "sha256": "3a671c387f7cabbc2a1909e6855c3a4799c35ed2c9b412ff51599dac1e1f5518",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/58-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/58-NT.jpg"
+    ]
+  },
+  {
+    "file": "59-NT.jpg",
+    "sha256": "e2e36e867c3039df1ffc524ab1a6671361955366699ad3f711a800d4509a8185",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/59-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/59-NT.jpg"
+    ]
+  },
+  {
+    "file": "60-NT.jpg",
+    "sha256": "c4d1ac3d073baa465e173bc069abd1582b26434ae9d8571dfd645e6197884a28",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/60-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/60-NT.jpg"
+    ]
+  },
+  {
+    "file": "61-NT.jpg",
+    "sha256": "73cbbd9094b6ba9cd29d628a46fb487e8fe044c140afd6777727616754f9cdf6",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/61-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/61-NT.jpg"
+    ]
+  },
+  {
+    "file": "62-NT.jpg",
+    "sha256": "96e090c5f3da8a346098fb45b4e236d3e2b535b4e5499a2508ba4cf988cba691",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/62-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/62-NT.jpg"
+    ]
+  },
+  {
+    "file": "63-NT.jpg",
+    "sha256": "0ad93381862b5b37e32691fb4ef07cd07f38fa98fa39b59d9677c5ecac5aa428",
+    "label": "Normal",
+    "original_paths": [
+      "Guide upload/NT/normaltrucks/63-NT.jpg",
+      "Guide upload/OT  NT/OT & NT/63-NT.jpg"
+    ]
+  },
+  {
+    "file": "67-OT.webp",
+    "sha256": "0e5eebace7d26ffc5b862470973aa0eb81920b253e6c561f4d2c092c0caff918",
+    "label": "Unverified",
+    "original_paths": [
+      "Guide upload/OT  NT/OT & NT/67-OT.webp"
+    ]
+  },
+  {
+    "file": "01-OT.JPG",
+    "sha256": "65b5b7a91f25e971cd6a6ba20251f49359b9b43775e23d7b8a67c008cfbfb600",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/01-OT.JPG",
+      "Guide upload/OT  NT/OT & NT/01-OT.JPG"
+    ]
+  },
+  {
+    "file": "02-OT.jpg",
+    "sha256": "a5f3414d59ada4887e9d025126a91d06c06bef5bfcef246dd9712c9784e785af",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/02-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/02-OT.jpg"
+    ]
+  },
+  {
+    "file": "03-OT.jpg",
+    "sha256": "ce40fbe44206c9d31f026a7b727d53481fb403fb52abeedd0af55e3fa95e5db7",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/03-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/03-OT.jpg"
+    ]
+  },
+  {
+    "file": "04-OT.jpg",
+    "sha256": "11e05cd892d524b47195f7b59f6823fc85b2a5acfe5e71637124c5166b4d51dc",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/04-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/04-OT.jpg"
+    ]
+  },
+  {
+    "file": "05-OT.jpg",
+    "sha256": "8779682f7a8295024a16a35ee7f730ae66286bc1a2ea14ad5c09cbb82df62137",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/05-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/05-OT.jpg"
+    ]
+  },
+  {
+    "file": "06-OT.jpg",
+    "sha256": "90a4439b0f81d06a724048565240e063d5ed3a6cf9336bcdac36d24ccaefbb8d",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/06-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/06-OT.jpg"
+    ]
+  },
+  {
+    "file": "07-OT.jpg",
+    "sha256": "285b6e63d4266cdc8de557eaa0b342ff05da3a7d11da8fe266b5a5bbedac1279",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/07-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/07-OT.jpg"
+    ]
+  },
+  {
+    "file": "08-OT.jpg",
+    "sha256": "424dd03c17769a7fb7ae0b327b251bb81874ab4710aeebab2093a94b0159b18d",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/08-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/08-OT.jpg"
+    ]
+  },
+  {
+    "file": "09-OT.jpg",
+    "sha256": "a38623a43a1eafd19fe235815f84164afff3bb3d942627368b3dd4b736bbb26d",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/09-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/09-OT.jpg"
+    ]
+  },
+  {
+    "file": "10-OT.jpg",
+    "sha256": "e287ad9d41f150210daf7faca4a0c3c8225941d29d4305b5619b7f0176848138",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/10-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/10-OT.jpg"
+    ]
+  },
+  {
+    "file": "11-OT.jpg",
+    "sha256": "47c8101a09d38d97462dd706cbc1348ec820c17630870d49f7bfa75ae362403f",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/11-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/11-OT.jpg"
+    ]
+  },
+  {
+    "file": "12-OT.jpg",
+    "sha256": "fe4167f9aa9e6851b96df4bda2b7d5f20803ec19812cf91986d4bc6d7dbfd350",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/12-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/12-OT.jpg"
+    ]
+  },
+  {
+    "file": "13-OT.jpg",
+    "sha256": "f14d759f05c9de0ae1cc33f74d3973c849291a30b8fd7f7768ee8fd7ae5bc6a2",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/13-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/13-OT.jpg"
+    ]
+  },
+  {
+    "file": "14-OT.jpg",
+    "sha256": "9e369335dba0696602caf12b3be6e6882e77bd31963f19a14539c30745fe72ad",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/14-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/14-OT.jpg"
+    ]
+  },
+  {
+    "file": "15-OT.jpg",
+    "sha256": "6a12b3cdeac85df635aa018da9554abb6ea23d9c394d6a61e773ab84ffd99751",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/15-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/15-OT.jpg"
+    ]
+  },
+  {
+    "file": "16-OT.jpg",
+    "sha256": "755cd06d58effff8ac445ffba8507898a92b3ebea895bbea0c0c97a15ad78b3a",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/16-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/16-OT.jpg"
+    ]
+  },
+  {
+    "file": "17-OT.jpg",
+    "sha256": "75b5459edc2648a4f9f1a05b1511e622fb9b15edc672439072fa10b1f0fb9624",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/17-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/17-OT.jpg"
+    ]
+  },
+  {
+    "file": "18-OT.jpg",
+    "sha256": "5e168983cf5a9583ae212570d877833f92625446e38fb9cca68bd10a3bc131bd",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/18-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/18-OT.jpg"
+    ]
+  },
+  {
+    "file": "19-OT.jpg",
+    "sha256": "85d1f3807033bb52708bf072696af3060101dbd154b7ab428ecdc321cfb61c5a",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/19-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/19-OT.jpg"
+    ]
+  },
+  {
+    "file": "20-OT.jpg",
+    "sha256": "d2e0f5f5b74a787fa343bd34be26212bb11d5bf834132a9db235063764fd0816",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/20-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/20-OT.jpg"
+    ]
+  },
+  {
+    "file": "21-OT.jpg",
+    "sha256": "a02662929ddeae1c708dcbd48f4f45ccec8495ac090d51af7ccb79a412634773",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/21-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/21-OT.jpg"
+    ]
+  },
+  {
+    "file": "22-OT.jpg",
+    "sha256": "d40bb9798ec0709715fcfee27135774e6390a96de7e7e327b842478845c3ead1",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/22-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/22-OT.jpg"
+    ]
+  },
+  {
+    "file": "23-OT.jpg",
+    "sha256": "7b0e3937b8da482b5c5ebcac7538672aa3936eb651dad1b1944a59790cfe4126",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/23-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/23-OT.jpg"
+    ]
+  },
+  {
+    "file": "24-OT.jpg",
+    "sha256": "0d0b1563051f4defef1b597b87954af7057c8f54d47466ec89f8f06fc345fcde",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/24-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/24-OT.jpg"
+    ]
+  },
+  {
+    "file": "25-OT.jpg",
+    "sha256": "2c0e2c0c92a492384460253a3c27035f781bff170ec81f52b40c9154234974eb",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/25-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/25-OT.jpg"
+    ]
+  },
+  {
+    "file": "26-OT.jpg",
+    "sha256": "06fcf158d47ce67c12ac8fedcded7b4278e15c8fdb5139d3e1686681f4105924",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/26-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/26-OT.jpg"
+    ]
+  },
+  {
+    "file": "27-OT.jpg",
+    "sha256": "721e4caa45c4d28b47799a3d48f8f9ae7c3187f77a949981ea55dec5f9df00ff",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/27-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/27-OT.jpg"
+    ]
+  },
+  {
+    "file": "28-OT.jpg",
+    "sha256": "b11e7920aeb0d9f99a6453e4a4bb6a958afbf1041f3109848df82d379f0f7ef9",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/28-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/28-OT.jpg"
+    ]
+  },
+  {
+    "file": "29-OT.jpg",
+    "sha256": "6b3e4e80bf87a3410a3b8eb730e80c7de7a5257655628f01cdec506048976fd3",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/29-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/29-OT.jpg"
+    ]
+  },
+  {
+    "file": "30-OT.jpg",
+    "sha256": "4e4565e0ec55b1e42a8d6a367754989b4fa4613846c30aaa147bb6601e90fe3a",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/30-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/30-OT.jpg"
+    ]
+  },
+  {
+    "file": "31-OT.jpg",
+    "sha256": "d4037765a8ff251331e6a619bd4d683145dd39ae3d485c4a550b8519beece366",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/31-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/31-OT.jpg"
+    ]
+  },
+  {
+    "file": "32-OT.jpg",
+    "sha256": "94f3ae0ac126db1e102a1084eb9e777f49dd58c40bf82a94c90862008ddfd280",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/32-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/32-OT.jpg"
+    ]
+  },
+  {
+    "file": "33-OT.jpg",
+    "sha256": "f59ce6c1dc19021c669ba9156168188ebe90cccf818ae18413261e347d10cd8b",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/33-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/33-OT.jpg"
+    ]
+  },
+  {
+    "file": "34-OT.jpg",
+    "sha256": "96ce4b88396b39d87007d692cb849a86c7065b2e891382a5b72c815db3e0d220",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/34-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/34-OT.jpg"
+    ]
+  },
+  {
+    "file": "35-OT.jpg",
+    "sha256": "827df5eaeb2cda701792300e6535eccce47d8256e159277e05ab45b862cec8c2",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/35-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/35-OT.jpg"
+    ]
+  },
+  {
+    "file": "36-OT.jpg",
+    "sha256": "d6a2ef90710f2ced484f7a5f954d771fbc7aae638bb36a309e2c135ce6b18023",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/36-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/36-OT.jpg"
+    ]
+  },
+  {
+    "file": "37-OT.jpg",
+    "sha256": "b80716749547c51e6976910a8b793c96ee541d48b403b4222a25ef46045e199a",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/37-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/37-OT.jpg"
+    ]
+  },
+  {
+    "file": "38-OT.jpg",
+    "sha256": "26414148bb7f0bf433c368d3f6bb75eee889145cd64cce21303d78ce5f2a153d",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/38-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/38-OT.jpg"
+    ]
+  },
+  {
+    "file": "39-OT.jpg",
+    "sha256": "910bff1c24431f8145a79d623b9ca4648416c586f81bd88cd03da241659e4efb",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/39-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/39-OT.jpg"
+    ]
+  },
+  {
+    "file": "40-OT.jpg",
+    "sha256": "403260ef20a79ade19e5aa034113db626ff14a8e7106b50547a23f62124ea3aa",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/40-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/40-OT.jpg"
+    ]
+  },
+  {
+    "file": "41-OT.jpg",
+    "sha256": "ac6d1cd77fb978bc18d6a404697fb5a9bc900c2dbf87fe41b20af2adc48a2c2c",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/41-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/41-OT.jpg"
+    ]
+  },
+  {
+    "file": "42-OT.jpg",
+    "sha256": "10e77b96f4f6c41fb39789868c0ab920f72d877501c611c68e0d5b01d88b9471",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/42-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/42-OT.jpg"
+    ]
+  },
+  {
+    "file": "43-OT.jpg",
+    "sha256": "f4d0cd36de589492bb831ebd491eebcc5c6295373df845aed780907ad11da202",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/43-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/43-OT.jpg"
+    ]
+  },
+  {
+    "file": "44-OT.jpg",
+    "sha256": "7d413832f8141c53001e4648efd33f0e724acb77fa49c326ae2c84ef113de4db",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/44-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/44-OT.jpg"
+    ]
+  },
+  {
+    "file": "45-OT.jfif",
+    "sha256": "c8e9e8fb63c20006d6d2c031f17060a6195e4337f49e2dca8d767c5a802e5e3e",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/45-OT.jfif",
+      "Guide upload/OT  NT/OT & NT/45-OT.jfif"
+    ]
+  },
+  {
+    "file": "46-OT.jpg",
+    "sha256": "6b56e553e0c5abaf9263ba22d3e387ce2a8b3f3f596f3dd7ae98b8938ce1d421",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/46-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/46-OT.jpg"
+    ]
+  },
+  {
+    "file": "47-OT.jpg",
+    "sha256": "cba61564229be14d67798c1426b974dc84951cb69f667f5f46cc8071a866c639",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/47-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/47-OT.jpg"
+    ]
+  },
+  {
+    "file": "48-OT.jpg",
+    "sha256": "742942244c3c28c3a6cf03b548562a8a99faa6742b64143bb2269a6eddefa407",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/48-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/48-OT.jpg"
+    ]
+  },
+  {
+    "file": "49-OT.jpg",
+    "sha256": "ea400e6e15d62d62d816d22112a229f12b16189acb08b2a34d141bf682b114a4",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/49-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/49-OT.jpg"
+    ]
+  },
+  {
+    "file": "50-OT.jpg",
+    "sha256": "79e6b8fd4de48de7f588ba3512f037d7f0f1ad558c782545a9b4bab80431a93b",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/50-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/50-OT.jpg"
+    ]
+  },
+  {
+    "file": "51-OT.jpg",
+    "sha256": "4c616e13e0c538f2543b1dc37554749ed93e98d59ad22d386ae39542e17c0226",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/51-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/51-OT.jpg"
+    ]
+  },
+  {
+    "file": "52-OT.png",
+    "sha256": "487b652abd5e3210ca55d1e0299f658ab1867c8a6ea578544014a3b736a62053",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/52-OT.png",
+      "Guide upload/OT  NT/OT & NT/52-OT.png"
+    ]
+  },
+  {
+    "file": "53-OT.jpg",
+    "sha256": "6759d0c8872e5f2b89deafea161d02905f6389fab4304db320aee416593e9569",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/53-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/53-OT.jpg"
+    ]
+  },
+  {
+    "file": "54-OT.jpg",
+    "sha256": "9d8bf4d16f005bc39cb283c8065482f8e3eef5d5e0316aed9f66210a467f498d",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/54-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/54-OT.jpg"
+    ]
+  },
+  {
+    "file": "55-OT.jpg",
+    "sha256": "49cc3c6e33fb3ccfa5c000c2628dc7e5ee73a26531a15cc614377bf131443219",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/55-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/55-OT.jpg"
+    ]
+  },
+  {
+    "file": "56-OT.jpg",
+    "sha256": "cb262e3c65b21a1d6bf1775ee19a00fa6e2be00b15524b6b098ef989e70dae2c",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/56-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/56-OT.jpg"
+    ]
+  },
+  {
+    "file": "57-OT.jpg",
+    "sha256": "dfe27549ec932977c07450fd2b94c7d1d4c6a1ed121c3667b49a5d012cdc130f",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/57-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/57-OT.jpg"
+    ]
+  },
+  {
+    "file": "58-OT.jpg",
+    "sha256": "f70ad8f40938b45e064bb5f00dc9c87db77f8e31997d336c08900789c18ba67f",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/58-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/58-OT.jpg"
+    ]
+  },
+  {
+    "file": "59-OT.jpg",
+    "sha256": "dbc461468e00571ec40c55bbfa71917d90310e255a4094903df22a1110505273",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/59-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/59-OT.jpg"
+    ]
+  },
+  {
+    "file": "60-OT.jpg",
+    "sha256": "14125806fd6fbce117c267ac74c63bb64f51faf89f9a40678065e13d355725d8",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/60-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/60-OT.jpg"
+    ]
+  },
+  {
+    "file": "61-OT.jpg",
+    "sha256": "8aa61037f8412a3ceff4aca6d5546890a3232015619654a9ca45ed30048830d0",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/61-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/61-OT.jpg"
+    ]
+  },
+  {
+    "file": "62-OT.png",
+    "sha256": "5995bd0d28ed051db6ad625d01802dfcdf4940813da11c9023b1f6efd5ad51c4",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/62-OT.png",
+      "Guide upload/OT  NT/OT & NT/62-OT.png"
+    ]
+  },
+  {
+    "file": "63-OT.jpg",
+    "sha256": "f1f16b123185d637420ed706524ee73c01163750b7baa3362096a6543cd0cfb5",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/63-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/63-OT.jpg"
+    ]
+  },
+  {
+    "file": "64-OT.jpg",
+    "sha256": "60e3bcf0173546b612adc856f6ad892b28ccfb54a3c7a24d2f74af649efc68f1",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/64-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/64-OT.jpg"
+    ]
+  },
+  {
+    "file": "65-OT.jpg",
+    "sha256": "51a1f9a9661219273ab4edeef866b4042922167dc906f99745401ad7d3d248a6",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/65-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/65-OT.jpg"
+    ]
+  },
+  {
+    "file": "66-OT.jpg",
+    "sha256": "cb5d8c5b80e06ed33696b01ad793f2b75ccbc9406306794d8e736d64334be374",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/66-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/66-OT.jpg"
+    ]
+  },
+  {
+    "file": "68-OT.jpg",
+    "sha256": "4efd29b9412f39a666392d6ae51966c7ea754976520bad4c301e48c3cd85cdb5",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/68-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/68-OT.jpg"
+    ]
+  },
+  {
+    "file": "69-OT.jpg",
+    "sha256": "fc8842a6ddb128c213bc89a71fb16f36e11480571d23aa1ec7e60c321300a020",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/69-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/69-OT.jpg"
+    ]
+  },
+  {
+    "file": "70-OT.jpg",
+    "sha256": "538f8bd092d1839ba6fbcb0a1ed47c19c452881671d3304aaeb33bced7ee136c",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/70-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/70-OT.jpg"
+    ]
+  },
+  {
+    "file": "71-OT.jpg",
+    "sha256": "5485007002ee0537b06d25201178b5ac6d8509fce011e47ebdbbbb3762b5fc48",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/71-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/71-OT.jpg"
+    ]
+  },
+  {
+    "file": "72-OT.jpg",
+    "sha256": "2086e2d72620d43044ee163bdd593c43c8e5a397ea0256c6567afd7a416cb190",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/72-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/72-OT.jpg"
+    ]
+  },
+  {
+    "file": "73-OT.jpg",
+    "sha256": "461ad477d80a0667296bdea3e1acf2765ea3915e55e3e14d80fc4460650423cf",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/73-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/73-OT.jpg"
+    ]
+  },
+  {
+    "file": "74-OT.jpg",
+    "sha256": "9a63a565de5cc7d0f4eb3336f76d21c63a02c597978b6911510113988f2119fe",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/74-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/74-OT.jpg"
+    ]
+  },
+  {
+    "file": "75-OT.jpg",
+    "sha256": "521ef5ccc84d74eb82560f888d87d6072c107c90fa43a6190fe6c8d88b9b978f",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/75-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/75-OT.jpg"
+    ]
+  },
+  {
+    "file": "76-OT.jpg",
+    "sha256": "f77c7067a55c1ef74c4e4cc10fc5f9a2d45e384bc6066f93445451c73a0042e1",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/76-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/76-OT.jpg"
+    ]
+  },
+  {
+    "file": "77-OT.jpg",
+    "sha256": "74e361d7669d3743feb5efad479394dfcbde64e15fd081d1646f465eacf379b2",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/77-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/77-OT.jpg"
+    ]
+  },
+  {
+    "file": "78-OT.jpg",
+    "sha256": "c886d294c91b04b2befe0f8fa208764b242b0e8ef0c64e553260c19197409558",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/78-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/78-OT.jpg"
+    ]
+  },
+  {
+    "file": "79-OT.jpg",
+    "sha256": "8af33e0f5a86c95bc1632f1cc896fd7c532417c4bef124f14edd404f1a0cbecd",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/79-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/79-OT.jpg"
+    ]
+  },
+  {
+    "file": "80-OT.png",
+    "sha256": "6c1d6692f76a996becb75b3166d3d91e559ba02531e0f2cb4e5637f71c3a9ff3",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/80-OT.png",
+      "Guide upload/OT  NT/OT & NT/80-OT.png"
+    ]
+  },
+  {
+    "file": "81-OT.jpg",
+    "sha256": "ee7cf5986b341e668b89bcd5007ca1a6696a8c036e0efca06729619e4fe41248",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/81-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/81-OT.jpg"
+    ]
+  },
+  {
+    "file": "82-OT.jpg",
+    "sha256": "1b859ae783eed3533cf480b2637a617d85e88a868994e7120619b4aa752dfd8b",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/82-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/82-OT.jpg"
+    ]
+  },
+  {
+    "file": "83-OT.jpg",
+    "sha256": "d82b1adbb55ccc6284e2bcc9c6013da551e7ebb317141668da6e3d82c1bbcddc",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/83-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/83-OT.jpg"
+    ]
+  },
+  {
+    "file": "84-OT.jpg",
+    "sha256": "e3d89a5ce329bf352cc68b5c81baa5e7e5bb2f369118e7a6e3eb0b129d741238",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/84-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/84-OT.jpg"
+    ]
+  },
+  {
+    "file": "85-OT.jpg",
+    "sha256": "a0188e53ed041cc40f99903d508f900c3b44148c0caa396c449b268299764aa6",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/85-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/85-OT.jpg"
+    ]
+  },
+  {
+    "file": "86-OT.jpg",
+    "sha256": "25b6e096b6e92b9fbe23ccc384e6c35e560ca27709ad4e853caf70e93f3e145e",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/86-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/86-OT.jpg"
+    ]
+  },
+  {
+    "file": "87-OT.jpg",
+    "sha256": "6cb07d97188fc94cc1b4faae56a23829948089001eb3fd580bea3cc6dd4c0d79",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/87-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/87-OT.jpg"
+    ]
+  },
+  {
+    "file": "88-OT.jpg",
+    "sha256": "4d826dc77c6c70e9949895766cbcdc8694ea878d1e3a138399cf6232be873fa7",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/88-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/88-OT.jpg"
+    ]
+  },
+  {
+    "file": "89-OT.jpg",
+    "sha256": "a49ab46f9ede8da30df178057fc460a29810841d7aa52350674271676435e2b8",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/89-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/89-OT.jpg"
+    ]
+  },
+  {
+    "file": "90-OT.jpg",
+    "sha256": "8e5501d022819458d4855ebb64d4a5dfa61c715f4424920ff632f63692450070",
+    "label": "Overloaded",
+    "original_paths": [
+      "Guide upload/OT/overtrucks/90-OT.jpg",
+      "Guide upload/OT  NT/OT & NT/90-OT.jpg"
+    ]
+  }
+]

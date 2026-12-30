@@ -1,0 +1,11 @@
+{
+  "file": "weights.pt",
+  "sha256": "1d96d7488a1ecef5c7bea50219565465559dbdbff5f284abdedf405dc047f58b",
+  "architecture": "YOLO11 Nano object detection",
+  "checkpoint_ultralytics_version": "8.3.4",
+  "checkpoint_date": "2025-04-10",
+  "classes": {"0": "normal_vehicle", "1": "overloaded_vehicle"},
+  "license": "AGPL-3.0",
+  "reported_validation_metrics": {"mAP50": 0.977, "precision": 0.963, "recall": 0.960, "F1": 0.961},
+  "metric_source": "User-provided Roboflow model details screenshot; not independently reproduced."
+}
